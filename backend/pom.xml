@@ -30,9 +30,11 @@
         <tag/>
         <url/>
     </scm>
-    <properties>
-        <java.version>17</java.version>
-    </properties>
+   <properties>
+    <java.version>17</java.version>
+    <sonar.host.url>http://192.168.56.10:9000</sonar.host.url>
+    <sonar.projectKey>DevOps-AppGestionDesProjets-main</sonar.projectKey>
+</properties>
     <dependencies>
         <dependency>
             <groupId>org.springframework.boot</groupId>
